@@ -1,0 +1,14 @@
+<launch>
+  <arg name="start_qianli" default="true"/>
+  <arg name="enable_sim_time" default="false"/>
+
+  <param name="/use_sim_time" value="$(arg enable_sim_time)"/>
+
+  <include file="$(find imu_gps_fusion)/launch/imu_gps_fusion.launch">
+    <arg name="enable_sim_time" value="$(arg enable_sim_time)"/>
+  </include>
+
+  <node pkg="pwm_se3_controller" type="pwm_se3_controller" name="pwm_se3_controller" output="screen"/>
+
+  <include if="$(arg start_qianli)" file="$(find ego_planner)/launch/qianli_planner.launch"/>
+</launch>

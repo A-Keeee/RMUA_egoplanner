@@ -1,0 +1,3 @@
+<launch>
+    <node name="qianli_v2_rviz" pkg="rviz" type="rviz" args="-d $(find ego_planner)/launch/qianli_v2_planner.rviz" required="true"/>
+</launch>

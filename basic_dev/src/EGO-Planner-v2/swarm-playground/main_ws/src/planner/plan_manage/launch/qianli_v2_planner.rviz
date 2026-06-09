@@ -1,0 +1,95 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+  - Class: rviz/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Alpha: 0.5
+      Cell Size: 1
+      Class: rviz/Grid
+      Color: 160; 160; 164
+      Enabled: true
+      Line Style:
+        Line Width: 0.03
+        Value: Lines
+      Name: Grid
+      Plane: XY
+      Plane Cell Count: 100
+      Reference Frame: camera_init
+      Value: true
+    - Class: rviz/PointCloud2
+      Color Transformer: Intensity
+      Enabled: true
+      Name: Rolling Occupancy
+      Size (Pixels): 3
+      Size (m): 0.08
+      Style: Points
+      Topic: /drone_0_ego_planner_node/grid_map/occupancy
+      Value: true
+    - Class: rviz/PointCloud2
+      Color: 255; 120; 40
+      Color Transformer: FlatColor
+      Enabled: true
+      Name: Inflated Occupancy
+      Size (Pixels): 3
+      Size (m): 0.08
+      Style: Points
+      Topic: /drone_0_ego_planner_node/grid_map/occupancy_inflate
+      Value: true
+    - Class: rviz/Marker
+      Enabled: true
+      Name: Goals
+      Topic: /drone_0_ego_planner_node/goal_point
+      Value: true
+    - Class: rviz/Marker
+      Enabled: true
+      Name: Global Trajectory
+      Topic: /drone_0_ego_planner_node/global_list
+      Value: true
+    - Class: rviz/Marker
+      Enabled: true
+      Name: Optimized Trajectory
+      Topic: /drone_0_ego_planner_node/optimal_list
+      Value: true
+    - Class: rviz/Marker
+      Enabled: true
+      Name: AStar
+      Topic: /drone_0_ego_planner_node/a_star_list
+      Value: true
+    - Class: rviz/Pose
+      Enabled: true
+      Name: Camera Pose
+      Topic: /drone_0_pcl_render_node/camera_pose
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: camera_init
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz/Interact
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+    - Class: rviz/SetInitialPose
+    - Class: rviz/SetGoal
+  Value: true
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 80
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Name: Current View
+      Pitch: 0.6
+      Target Frame: camera_init
+      Yaw: 0.8
+Window Geometry:
+  Height: 900
+  Width: 1440
+  X: 0
+  Y: 0
